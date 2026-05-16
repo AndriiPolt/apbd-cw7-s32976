@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeFirstAnnotations", "CodeFirstAnnotations\CodeFirstAnnotations.csproj", "{88A45405-E64A-40F6-8539-36E57C391826}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{88A45405-E64A-40F6-8539-36E57C391826}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88A45405-E64A-40F6-8539-36E57C391826}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88A45405-E64A-40F6-8539-36E57C391826}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88A45405-E64A-40F6-8539-36E57C391826}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
